@@ -64,7 +64,7 @@ Kör `npx expo start` i terminalen och scanna QR-koden med Expo Go-appen eller k
   </summary>
   <ul>
   <li>Använd VS Code eller annan editor du är bekväm med</li>
-  <li>Ändra bara texten inom `<Text>` tags först</li>
+  <li>Ändra bara texten inom `&lt;Text&gt;` tags först</li>
   <li>Notera hur snabbt ändringarna syns på telefonen</li>
   <li>Om appen inte uppdateras, skaka telefonen för att öppna utvecklarmenyn</li>
   </ul>
@@ -95,7 +95,7 @@ Använd sedan `<MyComponent />` inuti `App` komponenten.
   <li>Lägg till komponenten ovanför `export default App;`</li>
   <li>Komponenter måste börja med stor bokstav</li>
   <li>Glöm inte att importera `Text` från 'react-native' om det inte redan är importerat</li>
-  <li>Komponenter kan användas som HTML-taggar med `<KomponentNamn />`</li>
+  <li>Komponenter kan användas som HTML-taggar med `&lt;KomponentNamn /&gt;`</li>
   </ul>
 </details>
 
@@ -250,7 +250,7 @@ function App() {
   </summary>
   <ul>
   <li>JSX kan bara returnera ett element på root-nivå</li>
-  <li>Slut in flera element i en `<View>` eller React Fragment `<>`</li>
+  <li>Slut in flera element i en `&lt;View&gt;` eller React Fragment `<>`</li>
   <li>Tänk på att det här är JavaScript, inte HTML</li>
   </ul>
 </details>
@@ -368,7 +368,7 @@ Skapa en knapp som visar "Tryck mig!" och loggar ett meddelande till konsolen n�
   <li>Importera `Button` från 'react-native'</li>
   <li>Använd `onPress` prop för att hantera klick</li>
   <li>`console.log()` syns i terminalen där Expo körs</li>
-  <li>Button syntax: <code>&lt;Button title="Text" onPress={() =&gt; console.log('Klickad!')} /&gt;<code/></li>
+  <li>Button syntax: <code>&lt;Button title="Text" onPress={() =&gt; console.log('Klickad!')} /&gt;</code></li>
   </ul>
 </details>
 
